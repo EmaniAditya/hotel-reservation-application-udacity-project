@@ -6,7 +6,7 @@ Welcome to the Hotel Reservation Application! This is a simple, robust console-b
 
 ### Customer Portal
 - **Create an Account:** Register securely using your email (validated with regex) and personal details.
-- **Find and Reserve Rooms:** Search for available rooms by specifying your check-in and check-out dates (Format: `dd/MM/yyyy`).
+- **Find and Reserve Rooms:** Search for available rooms by specifying your check-in and check-out dates (Format: `dd/mm/yyyy`).
 - **Smart Recommendations:** If your desired dates are unavailable, our system automatically searches for rooms 7 days ahead to provide alternative options!
 - **View Reservations:** Easily access all your past and upcoming reservations with your registered email.
 
@@ -38,10 +38,6 @@ Welcome to the Hotel Reservation Application! This is a simple, robust console-b
 - **Language:** Java
 - **Data Structures:** Collections (Maps, Lists, Sets) for fast and efficient in-memory data management.
 - **Architecture:** Object-Oriented Programming (Polymorphism, Encapsulation, Singleton pattern for services).
-
-## 🌍 Localization
-- **Dates:** Uses the Indian standard format `dd/MM/yyyy`.
-- **Currency:** Uses the Indian Rupee symbol `₹`.
 
 ---
 *Developed for the Udacity Java Developer course.*
